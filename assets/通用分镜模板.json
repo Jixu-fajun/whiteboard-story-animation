@@ -1,0 +1,36 @@
+{
+  "size": [1280, 720],
+  "fps": 24,
+  "background": "#F4F0E4",
+  "reference_style": true,
+  "transition": 0.25,
+  "scenes": [
+    {
+      "title": "水从哪里来",
+      "narration": "白云变成雨，雨水汇成河流",
+      "hold": 0.5,
+      "layout": {"columns": 2, "margin": 90, "gap": 80, "top": 145, "bottom": 470, "scale": 0.9, "auto_tags": true},
+      "elements": [
+        {"group": "left", "type": "path", "d": "M25 70 C8 70 2 52 14 44 C10 28 30 18 42 28 C48 10 76 8 84 24 C100 14 118 28 110 42 C124 46 120 66 105 68 L25 70 Z", "at": [100, 100], "scale": 2, "width": 5},
+        {"group": "left", "type": "path", "d": "M120 250 L100 290 M180 250 L160 290 M240 250 L220 290", "color": "accent", "width": 5},
+        {"group": "left", "type": "tag", "text": "云和雨", "after": 2},
+        {"group": "right", "type": "path", "d": "M0 20 Q25 0 50 20 Q75 40 100 20 Q125 0 150 20 Q175 40 200 20 M0 55 Q25 35 50 55 Q75 75 100 55 Q125 35 150 55 Q175 75 200 55", "at": [60, 170], "scale": 1.5, "width": 5},
+        {"group": "right", "type": "tag", "text": "河流", "after": 3}
+      ]
+    },
+    {
+      "title": "节约用水怎么做",
+      "narration": "把节水拆成三个小动作，随手就能做到",
+      "hold": 0.8,
+      "layout": {"columns": 3, "margin": 70, "gap": 60, "top": 190, "bottom": 460, "auto_tags": true},
+      "elements": [
+        {"group": "left", "type": "path", "d": "M0 45 L35 80 L100 0", "color": "accent", "width": 8},
+        {"group": "left", "type": "tag", "text": "随手关紧", "after": 1},
+        {"group": "middle", "type": "path", "d": "M0 45 L35 80 L100 0", "color": "accent", "width": 8},
+        {"group": "middle", "type": "tag", "text": "循环使用", "after": 2},
+        {"group": "right", "type": "path", "d": "M0 45 L35 80 L100 0", "color": "accent", "width": 8},
+        {"group": "right", "type": "tag", "text": "及时检查", "after": 3}
+      ]
+    }
+  ]
+}

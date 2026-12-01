@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments (Track A builds its own .venv locally)
+.venv/
+venv/
+env/
+
+# Local runtime outputs
+audio/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+timeline.json
+story.with_audio.json
+sheet.jpg
+sample.png
+*_out/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Secrets
+.env
+*.token

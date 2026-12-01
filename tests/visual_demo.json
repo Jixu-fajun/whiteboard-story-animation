@@ -1,0 +1,31 @@
+{
+  "size": [1080, 1920],
+  "fps": 24,
+  "theme": "paper",
+  "transition": 0.35,
+  "hold": 0.6,
+  "safe_area": "douyin",
+  "scenes": [
+    {
+      "title": "水循环：一场没有终点的旅行",
+      "narration": "太阳晒热海水，水汽升空成云，遇冷落雨，又汇回河流。",
+      "elements": [
+        {"type": "circle", "cx": 200, "cy": 150, "r": 70, "width": 6, "color": "amber", "fill": "amber", "smooth": true},
+        {"type": "path", "d": "M170 140 L230 140 M200 110 L200 170 M178 118 L222 162 M178 162 L222 118", "width": 5, "color": "amber"},
+        {"type": "path", "d": "M420 230 Q470 170 520 230 Q570 290 620 230 Q670 170 720 230 Q770 290 820 230", "width": 6, "color": "blue"},
+        {"type": "path", "d": "M420 280 Q470 220 520 280 Q570 340 620 280 Q670 220 720 280 Q770 340 820 280", "width": 6, "color": "blue", "fill": "blue"},
+        {"type": "path", "d": "M300 300 L300 420 M280 390 L300 420 L320 390", "width": 6, "color": "red"},
+        {"type": "path", "d": "M120 470 Q320 430 520 470 Q720 510 920 470", "width": 7, "color": "teal"},
+        {"type": "path", "d": "M120 470 Q320 430 520 470 Q720 510 920 470 L900 520 Q720 560 520 520 Q320 480 140 520 Z", "width": 7, "color": "teal", "fill": "teal"},
+        {"type": "path", "d": "M560 560 C560 520 620 520 620 560 C660 540 690 590 650 605 L570 605 C540 600 540 570 560 560 Z", "width": 5, "color": "green", "fill": "green"},
+        {"type": "text", "text": "蒸发", "at": [150, 640], "size": 54, "color": "amber", "bold": true, "highlight": true, "after": 4},
+        {"type": "text", "text": "凝结", "at": [470, 640], "size": 54, "color": "blue", "bold": true, "highlight": true, "after": 5},
+        {"type": "text", "text": "降水", "at": [720, 640], "size": 54, "color": "teal", "bold": true, "highlight": true, "after": 7},
+        {"type": "tag", "text": "太阳提供能量", "at": [120, 740], "tone": "amber", "after": 2},
+        {"type": "tag", "text": "水汽上升", "at": [470, 740], "tone": "blue", "after": 4},
+        {"type": "tag", "text": "汇入河流", "at": [720, 740], "tone": "teal", "after": 8},
+        {"type": "tag", "text": "循环往复", "at": [330, 820], "tone": "purple", "after": 9}
+      ]
+    }
+  ]
+}

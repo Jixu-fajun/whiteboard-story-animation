@@ -1,0 +1,13 @@
+{
+  "anchor": [
+    15.0,
+    68.0
+  ],
+  "source_width": 205,
+  "source_height": 242,
+  "pen_tip_src": [
+    15.0,
+    56.0
+  ],
+  "note": "anchor 为笔尖在 hand.png 原始像素中的坐标；引擎按显示宽度等比缩放。"
+}

@@ -1,0 +1,35 @@
+{
+  "_说明": "主题可在此覆盖或新增。palette 九色可按主题单独改；background_style 可选 soft/plain/dots/grid。marker 为默认（橙色马克笔手绘，配 drawing-hand.png）。",
+  "marker": {
+    "paper": "#EEF1EE", "ink": "#2B2B2B", "accent": "#E8722A", "sub": "#3B4756", "muted": "#7B8794",
+    "background_style": "soft"
+  },
+  "paper": {
+    "paper": "#EEF1EE", "ink": "#1F2A37", "accent": "#E8622C", "sub": "#3B4756", "muted": "#7B8794",
+    "background_style": "soft"
+  },
+  "classic": {
+    "paper": "#F4F0E4", "ink": "#2B2B2B", "accent": "#E8722A", "sub": "#333333", "muted": "#7A7468",
+    "background_style": "plain"
+  },
+  "warm": {
+    "paper": "#FBEDE3", "ink": "#33261F", "accent": "#D9572B", "sub": "#4A3A32", "muted": "#8C776B",
+    "background_style": "soft"
+  },
+  "cool": {
+    "paper": "#E9F0F8", "ink": "#16202B", "accent": "#1F6FB2", "sub": "#2B3745", "muted": "#6B7A8C",
+    "background_style": "soft"
+  },
+  "mint": {
+    "paper": "#E6F3F0", "ink": "#17302C", "accent": "#0E8C74", "sub": "#27423D", "muted": "#6E8C86",
+    "background_style": "soft"
+  },
+  "sakura": {
+    "paper": "#FBEBEE", "ink": "#3A2430", "accent": "#C94F7C", "sub": "#4C3540", "muted": "#94757F",
+    "background_style": "soft"
+  },
+  "midnight": {
+    "paper": "#1B2430", "ink": "#F1F4F8", "accent": "#FF8A4C", "sub": "#C9D2DE", "muted": "#8795A6",
+    "background_style": "soft", "dark": true
+  }
+}

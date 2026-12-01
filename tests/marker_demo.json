@@ -1,0 +1,20 @@
+{
+  "size": [1080, 1920],
+  "fps": 24,
+  "theme": "marker",
+  "background_style": "soft",
+  "title": "橙色马克笔手绘·锁定手部",
+  "watermark": "姜哥爱胡说",
+  "scenes": [
+    {
+      "title": "碳中和是什么",
+      "narration": "碳中和，就是通过减排和吸碳，让二氧化碳净排放归零。",
+      "elements": [
+        {"type": "path", "d": "M240 700 C 400 560, 680 560, 840 700 C 680 840, 400 840, 240 700 Z", "width": 7, "color": "accent", "fill": "amber"},
+        {"type": "text", "text": "减排", "at": [430, 650], "size": 56, "bold": true, "color": "ink", "after": 1},
+        {"type": "path", "d": "M300 1000 L 780 1000", "width": 6, "color": "teal", "after": 1},
+        {"type": "tag", "text": "净排放归零", "at": [380, 1080], "tone": "accent", "after": 2}
+      ]
+    }
+  ]
+}

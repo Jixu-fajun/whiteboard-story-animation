@@ -1,0 +1,106 @@
+{
+  "size": [
+    640,
+    360
+  ],
+  "fps": 12,
+  "theme": "classic",
+  "reference_style": true,
+  "transition": 0.2,
+  "scenes": [
+    {
+      "title": "水的循环",
+      "narration": "太阳晒热海水，变成水蒸气升上天空",
+      "hold": 0.3,
+      "layout": {
+        "columns": 2,
+        "margin": 40,
+        "gap": 30,
+        "top": 70,
+        "bottom": 260,
+        "auto_tags": true
+      },
+      "elements": [
+        {
+          "group": "left",
+          "type": "circle",
+          "cx": 60,
+          "cy": 60,
+          "r": 35,
+          "width": 4,
+          "color": "accent"
+        },
+        {
+          "group": "left",
+          "type": "path",
+          "d": "M20 100 Q40 70 60 100 Q80 130 100 100",
+          "width": 4
+        },
+        {
+          "group": "left",
+          "type": "tag",
+          "text": "蒸发",
+          "after": 2
+        },
+        {
+          "group": "right",
+          "type": "path",
+          "d": "M0 0 L60 0 L60 90 L0 90 Z",
+          "width": 4
+        },
+        {
+          "group": "right",
+          "type": "path",
+          "d": "M10 30 L50 30 M10 50 L50 50",
+          "width": 4
+        },
+        {
+          "group": "right",
+          "type": "tag",
+          "text": "云层",
+          "after": 2
+        }
+      ]
+    },
+    {
+      "title": "降雨与汇流",
+      "narration": "水汽遇冷凝结成云，落雨汇成河流",
+      "hold": 0.3,
+      "layout": {
+        "columns": 2,
+        "margin": 40,
+        "gap": 30,
+        "top": 70,
+        "bottom": 260,
+        "auto_tags": true
+      },
+      "elements": [
+        {
+          "group": "left",
+          "type": "path",
+          "d": "M20 20 L40 60 L30 60 L50 100",
+          "width": 4,
+          "color": "accent"
+        },
+        {
+          "group": "left",
+          "type": "tag",
+          "text": "降雨",
+          "after": 1
+        },
+        {
+          "group": "right",
+          "type": "path",
+          "d": "M0 40 Q30 20 60 40 Q90 60 120 40",
+          "width": 4
+        },
+        {
+          "group": "right",
+          "type": "tag",
+          "text": "河流",
+          "after": 1
+        }
+      ]
+    }
+  ]
+}
